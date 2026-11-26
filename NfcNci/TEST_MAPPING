@@ -1,0 +1,33 @@
+{
+  "presubmit": [
+    {
+      "name": "NfcTestCases"
+    },
+    {
+      "name": "CtsNfcTestCases"
+    },
+    {
+      "name": "NfcNciUnitTests"
+    }
+  ],
+  "postsubmit": [
+    {
+      "name": "NfcNciUnitTests",
+      "keywords": ["primary-device"]
+    },
+    {
+      "name": "libnfc-nci-jni-tests",
+      "keywords": ["primary-device"]
+    }
+  ],
+  "wear-cts-presubmit": [
+    {
+      "name": "CtsNfcTestCases",
+      "options": [
+       {
+         "include-filter": "android.nfc.cts.CardEmulationTest"
+       }
+     ]
+    }
+  ]
+}
